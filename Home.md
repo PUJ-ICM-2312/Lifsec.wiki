@@ -19,7 +19,8 @@
 [Propuesta de Proyecto Lifsec.pdf](https://github.com/user-attachments/files/18874525/Propuesta.de.Proyecto.Lifsec.pdf)
 
 ## Historias de usuario
-![historias_usuario](https://github.com/user-attachments/assets/7cb6eb5e-432b-4bfa-944a-a78a0d7fba71)
+![Historias de Usuario](https://github.com/user-attachments/assets/e9ea82dd-ed02-4fdc-a563-14a25734bbb5)
+
 
 ##Diagrama de clases inicial del Proyecto
 ![diagrama_clase](https://github.com/user-attachments/assets/fb650644-f64f-4bf4-aa13-b8e74f02b3da)
