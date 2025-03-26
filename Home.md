@@ -15,6 +15,7 @@
 **Samuel Campos:** Me gusta el desarrollo y tocar instrumentos musicales, en cuánto al proyecto deseo hacer una aplicación completa y útil para un gran número de personas.
 
 # Entregables
+
 ## Presentación de la propuesta
 [Propuesta de Proyecto Lifsec.pdf](https://github.com/user-attachments/files/18874525/Propuesta.de.Proyecto.Lifsec.pdf)
 
@@ -22,6 +23,6 @@
 ![Historias de Usuario](https://github.com/user-attachments/assets/e9ea82dd-ed02-4fdc-a563-14a25734bbb5)
 
 
-##Diagrama de clases inicial del Proyecto
+## Diagrama de clases inicial del Proyecto
 ![diagrama_clase](https://github.com/user-attachments/assets/fb650644-f64f-4bf4-aa13-b8e74f02b3da)
 
