@@ -24,5 +24,7 @@
 
 
 ## Diagrama de clases inicial del Proyecto
-![diagrama_clase](https://github.com/user-attachments/assets/fb650644-f64f-4bf4-aa13-b8e74f02b3da)
+
+![Diagrama clases Dominio Lifsec](https://github.com/user-attachments/assets/118f84b6-1eb5-475a-8f4d-90ca05372cc3)
+
 
