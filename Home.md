@@ -20,10 +20,15 @@
 [Propuesta de Proyecto Lifsec.pdf](https://github.com/user-attachments/files/18874525/Propuesta.de.Proyecto.Lifsec.pdf)
 
 ## Historias de usuario
+
+[Ingresa al enlace](https://miro.com/welcomeonboard/R1lBRUtMRE1GaEQxVmJCMEp4cVN2alhhY3BZSFViMXNDUktsNVZ2cHhpYkpZYXhYZXlDVE00WUxnN0FkM1JwTkNmbHg3THZQVEExZ21HV0hNSDJwY2RPK2x0d2ZZVi9JWVUyMU11N1hwTjM4ZnZySHdBbGZkclAxcVhQWW8zS2ZnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=349603649174)
+
 ![Historias de Usuario](https://github.com/user-attachments/assets/e9ea82dd-ed02-4fdc-a563-14a25734bbb5)
 
 
 ## Diagrama de clases inicial del Proyecto
+
+[Ingresar al enlace](https://lucid.app/lucidchart/0194e5d5-147b-4bb9-9384-5b539cb73e6d/edit?viewport_loc=59%2C214%2C1683%2C877%2CHWEp-vi-RSFO&invitationId=inv_ea9ff5db-7d20-4601-9869-80139bf73291)
 
 ![Diagrama clases Dominio Lifsec](https://github.com/user-attachments/assets/118f84b6-1eb5-475a-8f4d-90ca05372cc3)
 
