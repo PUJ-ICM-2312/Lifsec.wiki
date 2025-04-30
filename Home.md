@@ -30,6 +30,7 @@
 
 [Ingresar al enlace](https://lucid.app/lucidchart/0194e5d5-147b-4bb9-9384-5b539cb73e6d/edit?viewport_loc=59%2C214%2C1683%2C877%2CHWEp-vi-RSFO&invitationId=inv_ea9ff5db-7d20-4601-9869-80139bf73291)
 
-![Diagrama clases Dominio Lifsec](https://github.com/user-attachments/assets/118f84b6-1eb5-475a-8f4d-90ca05372cc3)
 
+
+![Diagrama clases Dominio Lifsec](https://github.com/user-attachments/assets/6b6dafc5-93b5-4752-a9d7-c4d5710133b2)
 
